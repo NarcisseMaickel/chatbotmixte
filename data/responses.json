@@ -1,0 +1,30 @@
+{
+    "salut": [
+        "Salut 😄",
+        "Bonjour !",
+        "Hey, comment vas-tu ?"
+    ],
+    "comment ca va": [
+        "Ça va super bien ! Et toi ?",
+        "Impeccable, merci !",
+        "Tranquille comme toujours 😎"
+    ],
+    "qui es tu": [
+        "Je suis ton chatbot intelligent !",
+        "Un assistant virtuel créé spécialement pour toi.",
+        "Je suis un bot qui apprend de nos conversations !"
+    ],
+    "merci": [
+        "Avec plaisir ! 😊",
+        "Je t'en prie !",
+        "C'est tout naturel !"
+    ],
+    "au revoir": [
+        "À bientôt ! 👋",
+        "Reviens quand tu veux !",
+        "Salut !"
+    ],
+    "couleur": [
+        "Le noir est ma préférée"
+    ]
+}
